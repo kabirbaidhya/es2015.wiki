@@ -54,3 +54,20 @@ console.log(f(1));
 console.log(f(1, 1));
 console.log(f(1, 1, 1));
 ```
+
+# String Interpolation
+
+Introduced expression interpolation and multi-line strings. 
+
+```javascript
+var customer = { name: "Foo" }
+var card = { amount: 7, product: "Bar", unitprice: 42 }
+var message = `Hello ${customer.name},
+want to buy ${card.amount} ${card.product} for
+a total of ${card.amount * card.unitprice} bucks?`;
+
+// The ES5 way
+var message5 = "Hello " + customer.name + ",\n" +
+"want to buy " + card.amount + " " + card.product + " for\n" +
+"a total of " + (card.amount * card.unitprice) + " bucks?";
+```
