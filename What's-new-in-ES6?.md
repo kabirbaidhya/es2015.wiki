@@ -71,3 +71,28 @@ var message5 = "Hello " + customer.name + ",\n" +
 "want to buy " + card.amount + " " + card.product + " for\n" +
 "a total of " + (card.amount * card.unitprice) + " bucks?";
 ```
+
+# Destructuring Assignment
+
+We can destructure arrays into variables like this: 
+```javascript
+var list = [ 1, 2, 3 ];
+var [ a, , b ] = list;
+[ b, a ] = [ a, b ];
+
+// Old ES5 way
+var list = [ 1, 2, 3 ];
+var a = list[0], b = list[2];
+var tmp = a; a = b; b = tmp;
+```
+
+Similarly, we can destructure objects like this: 
+```javascript
+var { op, lhs, rhs } = getASTNode();
+
+// Old ES5 way
+var tmp = getASTNode();
+var op  = tmp.op;
+var lhs = tmp.lhs;
+var rhs = tmp.rhs;
+```
