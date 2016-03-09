@@ -15,7 +15,7 @@ Introduced Block-scoped variables using `let`
 ```javascript
 var a = 10;
 
-for (let i = 0; i < 50; i++) {
+for (let i = 0; i < 10; i++) {
     let x = i + a;
     console.log(x, i, a);
 }
