@@ -125,3 +125,9 @@ Shape.prototype.move = function (x, y) {
     this.y = y;
 };
 ```
+
+## Others
+There still are lots of other important features, check these links for full information: 
+* https://github.com/lukehoban/es6features
+* http://es6-features.org/
+* https://babeljs.io/docs/learn-es2015/
