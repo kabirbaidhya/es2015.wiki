@@ -1,1 +1,1 @@
-Welcome to the es2015 wiki!
+# EcmaScript 6 (ES2015)
