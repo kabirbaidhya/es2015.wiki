@@ -40,3 +40,17 @@ setTimeout(function() {
      console.log('Hello from the ES5');
 }, 1000);
 ```
+
+# Default parameters
+
+Simple and intuitive default values for function parameters.
+
+```javascript
+function f (x, y = 7, z = 42) {
+    return x + y + z
+}
+
+console.log(f(1));
+console.log(f(1, 1));
+console.log(f(1, 1, 1));
+```
