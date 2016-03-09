@@ -22,3 +22,21 @@ for (let i = 0; i < 10; i++) {
 
 console.log(x, i, a);
 ```
+
+## Arrow Syntax
+
+Introduce short hand syntax for closures with `=>`
+
+```javascript
+odds  = evens.map(v => v + 1);
+pairs = evens.map(v => ({ even: v, odd: v + 1 }));
+nums  = evens.map((v, i) => v + i);
+
+// ES6 way
+setTimeout(() => console.log('Hello from the ES6'), 1000);
+
+// ES5 way
+setTimeout(function() {
+     console.log('Hello from the ES5');
+}, 1000);
+```
