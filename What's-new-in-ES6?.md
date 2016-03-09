@@ -96,3 +96,23 @@ var op  = tmp.op;
 var lhs = tmp.lhs;
 var rhs = tmp.rhs;
 ```
+
+
+# ES6 Classes
+
+More OOP-style and boilerplate-free classes.
+
+```javascript
+class Shape {
+    constructor (x, y) {
+        this.move(x, y)
+    }
+    move (x, y) {
+        this.x = x
+        this.y = y
+    }
+}
+
+var s = new Shape(1, 2);
+console.log(s);
+```
