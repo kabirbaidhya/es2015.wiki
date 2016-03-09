@@ -115,4 +115,13 @@ class Shape {
 
 var s = new Shape(1, 2);
 console.log(s);
+
+// Old ES5 way
+var Shape = function (x, y) {
+    this.move(x, y);
+};
+Shape.prototype.move = function (x, y) {
+    this.x = x;
+    this.y = y;
+};
 ```
